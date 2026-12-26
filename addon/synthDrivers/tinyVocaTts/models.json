@@ -616,31 +616,31 @@
 				"module": "g2p"
 			},
 			"name": "tiny-voca Tiếng Việt",
-			"summary": "Northern Vietnamese, three female voices",
-			"description": "A 4.77M-parameter Northern Vietnamese model with three female voices (Mai Anh, Quỳnh Anh, Trúc Ly) and an HN-Vocos waveform head. Uses the model's deterministic rule-based Vietnamese G2P.",
+			"summary": "Northern Vietnamese, male and female voices",
+			"description": "A 4.77M-parameter Northern Vietnamese model (v0.2.4) with two voices, male and female, and an HN-Vocos waveform head. Uses the model's deterministic rule-based Vietnamese G2P.",
 			"bundled": false,
-			"repo": "datmt24/tiny-voca-vi",
+			"repo": "datmt24/pocket-voices",
 			"files": [
 				{
 					"path": "LICENSE",
 					"name": "LICENSE",
 					"size": 11358,
 					"sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-					"url": "https://huggingface.co/datmt24/tiny-voca-vi/resolve/main/LICENSE"
+					"url": "https://huggingface.co/datmt24/pocket-voices/resolve/main/LICENSE"
 				},
 				{
 					"path": "THIRD_PARTY_LICENSES.md",
 					"name": "THIRD_PARTY_LICENSES.md",
-					"size": 1963,
-					"sha256": "5a999da4f7b7393c07cb12506d23ba1fb57cf6d4c85ebe0e1667f1fd9809cd1d",
-					"url": "https://huggingface.co/datmt24/tiny-voca-vi/resolve/main/THIRD_PARTY_LICENSES.md"
+					"size": 2517,
+					"sha256": "9bf2321da3d62eb451e8c5a88c62543e92a9ea32c44f714ef4f6be43872d9baf",
+					"url": "https://huggingface.co/datmt24/pocket-voices/resolve/main/THIRD_PARTY_LICENSES.md"
 				},
 				{
 					"path": "config.json",
 					"name": "config.json",
-					"size": 202,
-					"sha256": "c12637b152030a2ca87d13ebf0fa728c808017fcbc26f3e9ce07832852554c05",
-					"url": "https://raw.githubusercontent.com/Eagalon/tiny-voca-nvda-addon/v1.3.0/frontends/vietnamese/config.json"
+					"size": 170,
+					"sha256": "4c53c9ad3424bcde506d3a614cbb7ff3469175b52656b93426882d5539b5ccda",
+					"url": "https://raw.githubusercontent.com/Eagalon/tiny-voca-nvda-addon/main/frontends/vietnamese/config.json"
 				},
 				{
 					"path": "frontend/en_lexicon.txt",
@@ -666,27 +666,23 @@
 				{
 					"path": "model.onnx",
 					"name": "model.onnx",
-					"size": 14328012,
-					"sha256": "5364cbf35cd55d7546dce91d6d48b93a67c2bd2426bd952ab267362c07b8915c",
-					"url": "https://huggingface.co/datmt24/tiny-voca-vi/resolve/main/onnx/tiny-voca-vi-v0.2.2-hnvocos-fp16.onnx"
+					"size": 14326476,
+					"sha256": "b55f879d98662d55e85c77b93d9bf642b4ba534c0d419aac045ebeb24190161b",
+					"url": "https://huggingface.co/datmt24/pocket-voices/resolve/main/onnx/vi/tiny-voca-vi-v0.2.4-hnvocos-fp16.onnx"
 				}
 			],
 			"voices": [
 				{
-					"key": "Mai Anh",
-					"label": "Female"
+					"key": "vi_male",
+					"label": "Male"
 				},
 				{
-					"key": "Quỳnh Anh",
-					"label": "Female"
-				},
-				{
-					"key": "Trúc Ly",
+					"key": "vi_female",
 					"label": "Female"
 				}
 			],
 			"license": "Apache-2.0",
-			"source": "https://huggingface.co/datmt24/tiny-voca-vi"
+			"source": "https://huggingface.co/datmt24/pocket-voices"
 		},
 		{
 			"id": "tiny-voca-persian",

@@ -37,7 +37,7 @@ More packs can be downloaded from inside NVDA:
 | tiny-voca Türkçe | Turkish | 2 | 21.4 MB |
 | tiny-voca العربية | Modern Standard Arabic | 8 | 108.9 MB |
 | tiny-voca 中文 | Mandarin Chinese | 2 | 21.4 MB |
-| tiny-voca Tiếng Việt | Vietnamese | 3 | 14.3 MB |
+| tiny-voca Tiếng Việt | Vietnamese | 2 | 14.3 MB |
 | tiny-voca فارسی | Persian | 2 | 21.4 MB |
 | tiny-voca Indic | 14 Indic languages | 14 | ~43 MB |
 
@@ -87,8 +87,8 @@ The voice list depends on the selected model.
 - **tiny-voca Türkçe**: tr_male (Male), tr_female (Female).
 - **tiny-voca العربية**: the same eight voice codes as the English packs.
 - **tiny-voca 中文**: F (Female), M (Male).
-- **tiny-voca Tiếng Việt**: Mai Anh, Quỳnh Anh, Trúc Ly (all female, Northern
-  Vietnamese).
+- **tiny-voca Tiếng Việt**: vi_male (Male), vi_female (Female) (Northern
+  Vietnamese, model v0.2.4).
 - **tiny-voca فارسی**: fa_male (Male), fa_female (Female).
 - **tiny-voca Indic**: hi_f (Hindi), bn_f (Bengali), ur_f (Urdu), or_f (Odia),
   ta_f (Tamil), kn_f (Kannada), te_f (Telugu), ml_f (Malayalam), sa_f
@@ -195,7 +195,7 @@ The Chinese model was created by songLucasXXX:
 https://huggingface.co/songLucasXXX/tiny-voca-zh
 
 The Vietnamese model and G2P were created by datmt:
-https://huggingface.co/datmt24/tiny-voca-vi
+https://huggingface.co/datmt24/pocket-voices
 
 The Persian model was created by oddadmix:
 https://huggingface.co/oddadmix/tiny-voca-persian

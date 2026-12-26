@@ -4,13 +4,11 @@
 	"max_tokens": 512,
 	"max_frames": 3000,
 	"speakers": [
-		"Mai Anh",
-		"Quỳnh Anh",
-		"Trúc Ly"
+		"vi_male",
+		"vi_female"
 	],
 	"voices": [
-		"Mai Anh",
-		"Quỳnh Anh",
-		"Trúc Ly"
+		"vi_male",
+		"vi_female"
 	]
 }

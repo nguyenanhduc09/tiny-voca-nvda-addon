@@ -47,7 +47,7 @@ files are included in the download.
 | tiny-voca العربية | 4.5M | Apache-2.0 | https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1 |
 | CATT (Arabic diacritizer) | - | Apache-2.0 | https://github.com/abjadai/catt |
 | tiny-voca 中文 | 4.5M | Apache-2.0 | https://huggingface.co/songLucasXXX/tiny-voca-zh |
-| tiny-voca Tiếng Việt | 4.77M | Apache-2.0 | https://huggingface.co/datmt24/tiny-voca-vi |
+| tiny-voca Tiếng Việt (v0.2.4) | 4.77M | Apache-2.0 | https://huggingface.co/datmt24/pocket-voices |
 | Vietnamese G2P and English lexicon | - | Apache-2.0; lexicon derived from CMUdict (BSD-style) | https://github.com/datmt/tiny-voca-vi |
 | tiny-voca فارسی | 4.6M | Apache-2.0 | https://huggingface.co/oddadmix/tiny-voca-persian |
 | tiny-voca Indic 30M | 29.5M | Apache-2.0 | https://huggingface.co/RL10x/tiny-voca-indic-30m |

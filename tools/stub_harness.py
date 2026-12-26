@@ -517,7 +517,7 @@ def run():
 			check(
 				"vi voices",
 				set(vietnamese._get_availableVoices())
-				== {"vi-VN:Mai Anh", "vi-VN:Quỳnh Anh", "vi-VN:Trúc Ly"},
+				== {"vi-VN:vi_male", "vi-VN:vi_female"},
 				str(list(vietnamese._get_availableVoices())),
 			)
 			viPlayer.feeds.clear()

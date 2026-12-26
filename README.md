@@ -22,7 +22,7 @@ downloadable from the add-on's settings panel:
 | tiny-voca Türkçe (`oddadmix/tiny-voca-turkish`) | Turkish | 4.53M | 2 | 21.4 MB |
 | tiny-voca العربية (`oddadmix/tiny-voca-arabic-v2.1`) | Modern Standard Arabic | 4.5M | 8 | 108.9 MB |
 | tiny-voca 中文 (`songLucasXXX/tiny-voca-zh`) | Mandarin Chinese | 4.5M | 2 | 21.4 MB |
-| tiny-voca Tiếng Việt (`datmt24/tiny-voca-vi`) | Vietnamese | 4.77M | 3 | 14.3 MB |
+| tiny-voca Tiếng Việt (`datmt24/pocket-voices`, v0.2.4) | Vietnamese | 4.77M | 2 | 14.3 MB |
 | tiny-voca فارسی (`oddadmix/tiny-voca-persian`) | Persian | 4.6M | 2 | 21.4 MB |
 | tiny-voca Indic (`RL10x/tiny-voca-indic-30m`) | 14 Indic languages | 29.5M | 14 | ~43 MB |
 
